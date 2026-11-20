@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Qurban | Software Engineer, AI & Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Hassan Qurban - Professional Software Engineer, AI Developer, Full Stack Web Developer (Python, Node.js, C#, ASP.NET MVC, SQL Server, Laravel, Wix Studio).">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Architectural Micro-Grid Background -->
+    <div class="bg-grid-pattern"></div>
+
+    <!-- Minimalist Professional Loader -->
+    <div id="loader-wrapper">
+        <div class="loader-content">
+            <div class="icon-group">
+                <div class="icon-box icon-1"><i class="fas fa-code"></i></div>
+                <div class="icon-box icon-2"><i class="fas fa-laptop-code"></i></div>
+                <div class="icon-box icon-3"><i class="fas fa-terminal"></i></div>
+            </div>
+
+            <h1 class="welcome-text">WELCOME TO</h1>
+            <h2 class="portfolio-text">HASSAN QURBAN <span class="highlight">.DEV</span></h2>
+
+            <div class="footer-group">
+                <span class="user-id">Software Engineer & Full Stack Developer</span>
+                <div class="loader-progress-bar">
+                    <div class="loader-progress-inner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="logo">
+            <span>Hassan</span>.dev <span class="logo-dot"></span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <!-- Theme Toggle Button -->
+            <button class="theme-toggle-btn" id="themeToggleBtn" title="Switch Theme (Dark/Light)" aria-label="Toggle Theme">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+            <a href="#contact" class="hire-me-btn">
+                <span>Hire Me</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <div class="hamburger" id="hamburger" aria-label="Menu Toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container Wrapper -->
+    <main class="site-wrapper">
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="status-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Available for High-Impact Projects & Roles</span>
+                </div>
+                
+                <h3 class="greeting">Hello & Welcome! I am</h3>
+                <h1 class="main-heading">
+                    Software Engineer <span class="highlight">&</span><br>
+                    <span class="highlight-ai">AI Solutions Developer</span>
+                </h1>
+
+                <div class="typing-container">
+                    <span class="typing-text" id="typing"></span>
+                </div>
+
+                <p class="description">
+                    Architecting modern digital solutions with <strong>Artificial Intelligence</strong>, enterprise <strong>Software Development (C#, ASP.NET MVC, SQL Server)</strong>, scalable <strong>Full Stack Web Systems (Python, Node.js, Laravel)</strong>, and bespoke <strong>Wix Studio</strong> creations.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary">
+                        <i class="fas fa-layer-group"></i> Explore My Work
+                    </a>
+                    <a href="https://wa.me/923422004590" target="_blank" class="btn-secondary">
+                        <i class="fab fa-whatsapp"></i> Instant Chat
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <span class="social-label">Connect:</span>
+                    <a href="https://wa.me/923710391108" target="_blank" class="social-icon" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://github.com/hassan2507b?tab=repositories" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/hassan-qurban-4848053a6" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/hassan_designer_wix/" target="_blank" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:hassanwork.pk@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-visual" id="heroVisual">
+                <div class="profile-wrapper">
+                    <div class="profile-frame-backdrop"></div>
+                    <div class="profile-card">
+                        <img src="image/my pic.jpeg" alt="Hassan Qurban - Software & AI Developer">
+                    </div>
+
+                    <!-- Floating Interactive Tech Badges -->
+                    <div class="floating-badge badge-ai">
+                        <i class="fas fa-brain"></i>
+                        <div class="badge-text">
+                            <span class="badge-title">AI & Python</span>
+                            <span class="badge-sub">Intelligent Solutions</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-software">
+                        <i class="fas fa-laptop-code"></i>
+                        <div class="badge-text">
+                            <span class="badge-title">C# & ASP.NET MVC</span>
+                            <span class="badge-sub">Enterprise Systems</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-wix">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                        <div class="badge-text">
+                            <span class="badge-title">Wix Studio</span>
+                            <span class="badge-sub">Pixel-Perfect UI</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-node">
+                        <i class="fab fa-node-js"></i>
+                        <div class="badge-text">
+                            <span class="badge-title">Node.js & SQL Server</span>
+                            <span class="badge-sub">High-Performance APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Code Window Card -->
+                    <div class="code-window-card">
+                        <div class="code-window-header">
+                            <div class="code-dots">
+                                <span class="code-dot dot-red"></span>
+                                <span class="code-dot dot-yellow"></span>
+                                <span class="code-dot dot-green"></span>
+                            </div>
+                            <div class="code-tabs">
+                                <button class="code-tab-btn active" data-tab="ai">AI_Agent.py</button>
+                                <button class="code-tab-btn" data-tab="csharp">Software.cs</button>
+                                <button class="code-tab-btn" data-tab="node">server.js</button>
+                            </div>
+                        </div>
+
+                        <div class="code-window-body">
+                            <!-- Python AI Snippet -->
+                            <div class="code-snippet active" id="snippet-ai">
+<span class="code-kw">class</span> <span class="code-class">HassanAI</span>:
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self):
+        self.stack = [<span class="code-str">"Python"</span>, <span class="code-str">"LLMs"</span>]
+        self.focus = <span class="code-str">"Intelligent Automation"</span>
+
+    <span class="code-kw">def</span> <span class="code-fn">solve</span>(self, task):
+        <span class="code-kw">return</span> <span class="code-str">"AI-Powered Solution Ready"</span></div>
+
+                            <!-- C# MVC Snippet -->
+                            <div class="code-snippet" id="snippet-csharp">
+<span class="code-kw">public class</span> <span class="code-class">SoftwareController</span> : <span class="code-class">Controller</span> {
+    <span class="code-kw">private readonly</span> <span class="code-class">ISqlService</span> _db;
+    
+    <span class="code-kw">public</span> <span class="code-class">IActionResult</span> <span class="code-fn">BuildSystem</span>() {
+        <span class="code-kw">var</span> app = <span class="code-str">"C# + ASP.NET MVC + SQL Server"</span>;
+        <span class="code-kw">return</span> <span class="code-fn">Ok</span>(app);
+    }
+}</div>
+
+                            <!-- Node.js Snippet -->
+                            <div class="code-snippet" id="snippet-node">
+<span class="code-kw">const</span> express = <span class="code-fn">require</span>(<span class="code-str">'express'</span>);
+<span class="code-kw">const</span> app = <span class="code-fn">express</span>();
+
+app.<span class="code-fn">get</span>(<span class="code-str">'/api/developer'</span>, (req, res) => {
+    res.<span class="code-fn">json</span>({
+        name: <span class="code-str">"Hassan Qurban"</span>,
+        skills: [<span class="code-str">"Node.js"</span>, <span class="code-str">"Laravel"</span>, <span class="code-str">"Wix Studio"</span>]
+    });
+});</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= LIVE COUNTER METRICS ================= -->
+        <section class="counter-section reveal" id="counters">
+            <div class="counter-box">
+                <div class="counter-icon"><i class="fas fa-check-double"></i></div>
+                <h2 data-target="15">0</h2>
+                <p>Completed Projects</p>
+            </div>
+
+            <div class="counter-box">
+                <div class="counter-icon"><i class="fas fa-users"></i></div>
+                <h2 data-target="10">0</h2>
+                <p>Satisfied Clients</p>
+            </div>
+
+            <div class="counter-box">
+                <div class="counter-icon"><i class="fas fa-calendar-check"></i></div>
+                <h2 data-target="2">0</h2>
+                <p>Years of Engineering</p>
+            </div>
+
+            <div class="counter-box">
+                <div class="counter-icon"><i class="fas fa-shield-alt"></i></div>
+                <h2 data-target="100">0</h2>
+                <p>Commitment & Quality</p>
+            </div>
+        </section>
+
+
+        <!-- ================= WHAT I DO / SERVICES SECTION ================= -->
+        <section id="services" class="services-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-cogs"></i> My Core Expertise</span>
+                <h2 class="main-title">Comprehensive <span class="highlight">Services & Solutions</span></h2>
+                <p class="section-desc">Delivering modern, scalable, and intelligent software engineering services designed for business growth and seamless user satisfaction.</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- 1. AI Development -->
+                <div class="service-card ai-card">
+                    <div class="service-header">
+                        <div class="service-icon-box">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span class="service-badge">Intelligent Tech</span>
+                    </div>
+                    <h3>AI & Automation Development</h3>
+                    <p>Building intelligent custom automation pipelines, generative AI integrations, smart assistants, and automated workflows using Python, modern LLM APIs, and data-driven algorithms.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Python</span>
+                        <span class="service-tag">Generative AI</span>
+                        <span class="service-tag">Automation</span>
+                        <span class="service-tag">API Integration</span>
+                    </div>
+                </div>
+
+                <!-- 2. Software Development (C#, MVC, SQL Server) -->
+                <div class="service-card software-card">
+                    <div class="service-header">
+                        <div class="service-icon-box">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <span class="service-badge">Enterprise Grade</span>
+                    </div>
+                    <h3>Software Engineering & MVC</h3>
+                    <p>Designing robust enterprise-level software systems, desktop applications, and scalable backend platforms using C#, ASP.NET MVC architecture, and relational Microsoft SQL Server databases.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">C#</span>
+                        <span class="service-tag">ASP.NET MVC</span>
+                        <span class="service-tag">SQL Server</span>
+                        <span class="service-tag">OOP Architecture</span>
+                    </div>
+                </div>
+
+                <!-- 3. Full Stack Web Development -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon-box">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <span class="service-badge">Full Stack</span>
+                    </div>
+                    <h3>Full Stack Web Development</h3>
+                    <p>Developing high-performance, responsive, and secure web applications with Node.js, PHP, Laravel, and MySQL. From frontend craft to reliable backend RESTful APIs.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Node.js</span>
+                        <span class="service-tag">PHP / Laravel</span>
+                        <span class="service-tag">JavaScript (ES6+)</span>
+                        <span class="service-tag">REST APIs</span>
+                    </div>
+                </div>
+
+                <!-- 4. Wix Studio & CMS Development -->
+                <div class="service-card wix-card">
+                    <div class="service-header">
+                        <div class="service-icon-box">
+                            <i class="fas fa-wand-magic-sparkles"></i>
+                        </div>
+                        <span class="service-badge">Creative UI</span>
+                    </div>
+                    <h3>Wix Studio & Custom CMS</h3>
+                    <p>Crafting bespoke, visually captivating Wix Studio websites with custom fluid breakpoints, responsive animations, Velo code interactions, and intuitive content management.</p>
+                    <div class="service-tags">
+                        <span class="service-tag">Wix Studio</span>
+                        <span class="service-tag">Custom Velo</span>
+                        <span class="service-tag">Fluid Animations</span>
+                        <span class="service-tag">E-Commerce</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ME SECTION ================= -->
+        <section id="about" class="about-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-user-tie"></i> Biography</span>
+                <h2 class="main-title">Professional <span class="highlight">Background</span></h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="about-content-wrapper">
+                <div class="about-narrative">
+                    <h3>Engineering with Passion, <span class="highlight">Precision</span> & Modern Tech</h3>
+                    <p>
+                        I am <strong>Hassan Qurban</strong>, a passionate <strong>Software Engineer, AI Developer, and Full Stack Web Specialist</strong>. My mission is to translate complex business challenges into sleek, high-performing digital realities.
+                    </p>
+                    <p>
+                        With extensive hands-on experience spanning <strong>AI workflows in Python</strong>, enterprise desktop and web solutions in <strong>C# & ASP.NET MVC</strong>, relational data modeling in <strong>Microsoft SQL Server & MySQL</strong>, dynamic APIs in <strong>Node.js and Laravel</strong>, and high-end visual experiences in <strong>Wix Studio</strong>, I deliver end-to-end craftsmanship.
+                    </p>
+                    <p>
+                        Whether building intelligent automation agents, scalable software architectures, or engaging interactive user interfaces, I prioritize clean code, responsive design, and bulletproof security.
+                    </p>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="highlight-box">
+                        <div class="highlight-icon"><i class="fas fa-brain"></i></div>
+                        <h4>AI & Automation</h4>
+                        <p>Harnessing Python and generative models to automate workflows.</p>
+                    </div>
+
+                    <div class="highlight-box">
+                        <div class="highlight-icon"><i class="fas fa-cubes"></i></div>
+                        <h4>MVC & Enterprise</h4>
+                        <p>Structured C# and ASP.NET MVC architecture for robust scalability.</p>
+                    </div>
+
+                    <div class="highlight-box">
+                        <div class="highlight-icon"><i class="fas fa-database"></i></div>
+                        <h4>Database Engineering</h4>
+                        <p>Optimized SQL Server and MySQL schemas with high transactional throughput.</p>
+                    </div>
+
+                    <div class="highlight-box">
+                        <div class="highlight-icon"><i class="fas fa-palette"></i></div>
+                        <h4>Creative Wix Studio</h4>
+                        <p>Bespoke web aesthetics with custom responsive layouts and fluid motion.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SKILLS MATRIX SECTION ================= -->
+        <section id="skills" class="skills-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-microchip"></i> Technical Arsenal</span>
+                <h2 class="main-title">Skills & <span class="highlight">Technologies</span></h2>
+                <p class="section-desc">A deep dive into the programming languages, frameworks, databases, and modern developer tools I use daily.</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="skills-matrix">
+                <!-- Category 1: AI & Programming Languages -->
+                <div class="skill-category-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i> AI & Languages
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-python" style="color: #38bdf8;"></i> Python (AI & Automation)</span>
+                                <span class="skill-pct">92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill ai" data-width="92%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-code" style="color: #818cf8;"></i> C# (.NET Framework)</span>
+                                <span class="skill-pct">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-js" style="color: #facc15;"></i> JavaScript (ES6+)</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-php" style="color: #a78bfa;"></i> PHP</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-html5" style="color: #fb923c;"></i> HTML5 & CSS3 / SCSS</span>
+                                <span class="skill-pct">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Backend & Frameworks -->
+                <div class="skill-category-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i> Frameworks & Backends
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-node-js" style="color: #4ade80;"></i> Node.js</span>
+                                <span class="skill-pct">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-network-wired" style="color: #60a5fa;"></i> ASP.NET MVC</span>
+                                <span class="skill-pct">86%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="86%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-laravel" style="color: #f87171;"></i> Laravel</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-bootstrap" style="color: #c084fc;"></i> Bootstrap 5</span>
+                                <span class="skill-pct">92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="92%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-plug" style="color: #38bdf8;"></i> RESTful APIs</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3: Databases & Architecture -->
+                <div class="skill-category-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-database"></i> Databases & Data
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-server" style="color: #f43f5e;"></i> Microsoft SQL Server</span>
+                                <span class="skill-pct">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="88%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-database" style="color: #38bdf8;"></i> MySQL Database</span>
+                                <span class="skill-pct">92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="92%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-leaf" style="color: #22c55e;"></i> MongoDB</span>
+                                <span class="skill-pct">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="80%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-sitemap" style="color: #a78bfa;"></i> MVC Architecture</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 4: CMS & Developer Tools -->
+                <div class="skill-category-card">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i> CMS, Design & Tools
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-wand-magic-sparkles" style="color: #fbbf24;"></i> Wix Studio (Advanced)</span>
+                                <span class="skill-pct">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-wordpress" style="color: #38bdf8;"></i> WordPress</span>
+                                <span class="skill-pct">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fab fa-git-alt" style="color: #f97316;"></i> Git & GitHub</span>
+                                <span class="skill-pct">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name-wrap"><i class="fas fa-laptop-code" style="color: #60a5fa;"></i> VS Code & Visual Studio</span>
+                                <span class="skill-pct">94%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="94%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+        <section id="projects" class="projects-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-briefcase"></i> Portfolio Showcase</span>
+                <h2 class="main-title">Featured <span class="highlight">Projects</span></h2>
+                <p class="section-desc">A selection of my recent web systems, digital platforms, and client designs.</p>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Applications</button>
+                <button class="filter-btn" data-filter="frontend">Frontend & E-Commerce</button>
+                <button class="filter-btn" data-filter="corporate">Corporate & Tech</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1: Shakes & Juices -->
+                <div class="project-card" data-category="web frontend">
+                    <div class="project-img">
+                        <img src="image/sk websiet.png" alt="Shakes and Juices Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Web Development</span>
+                        </div>
+                        <h3>Shakes & Juices Store</h3>
+                        <p class="project-desc">Interactive and fresh beverage platform with engaging UI, animated cards, and responsive product catalog.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsive</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/Shreak-And-Juics/" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Nextag Bags -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-img">
+                        <img src="image/bag.png" alt="Nextag Bag E-Commerce Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">E-Commerce UI</span>
+                        </div>
+                        <h3>Nextag Bag Brand</h3>
+                        <p class="project-desc">Modern retail storefront showcasing luxury bag collections with clean minimalist aesthetics and seamless cart interaction.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/bags/" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: National Park -->
+                <div class="project-card" data-category="web corporate">
+                    <div class="project-img">
+                        <img src="image/nationalpark.png" alt="National Park Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Tourism & Web</span>
+                        </div>
+                        <h3>National Park Portal</h3>
+                        <p class="project-desc">Immersive nature tourism website featuring wildlife exhibits, reservation views, and scenic interactive galleries.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Animations</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/National-Park-Websites/" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Clothes Fashion -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-img">
+                        <img src="image/clothes.png" alt="Clothes Fashion Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Fashion E-Commerce</span>
+                        </div>
+                        <h3>Trendy Clothes Apparel</h3>
+                        <p class="project-desc">Sleek apparel showcase featuring seasonal collections, interactive size & color pickers, and dynamic pricing views.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/Clothes-Websites/" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: HakTech Solutions -->
+                <div class="project-card" data-category="corporate web">
+                    <div class="project-img">
+                        <img src="image/haktak.png" alt="HakTech Solutions Corporate Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Tech Solutions</span>
+                        </div>
+                        <h3>HakTech Solutions</h3>
+                        <p class="project-desc">Corporate technology consulting portal with dark-mode aesthetic, service grids, testimonials, and client lead funnel.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Corporate</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/Haktech-Solution/index.html" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Luxury Beauty -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-img">
+                        <img src="image/luxery.png" alt="Luxury Beauty Cosmetics Website" loading="lazy">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Luxury Branding</span>
+                        </div>
+                        <h3>Luxury Cosmetics Brand</h3>
+                        <p class="project-desc">Elegant high-end cosmetic brand platform with typography-focused layout, smooth hover transitions, and product discovery.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Branding</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://hassan2507b.github.io/Luxury-beauty-Website/index.html" target="_blank" class="view-site-btn">
+                                <span>Live Demo</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= WORKFLOW / PROCESS SECTION ================= -->
+        <section class="workflow-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-stream"></i> Engineering Process</span>
+                <h2 class="main-title">How I Bring Ideas <span class="highlight">To Life</span></h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="workflow-grid">
+                <div class="workflow-card">
+                    <div class="workflow-number">01</div>
+                    <h3>Discovery & Architecture</h3>
+                    <p>Analyzing functional requirements, data schemas (SQL Server/MySQL), and choosing the optimal software stack (AI, MVC, or Web).</p>
+                </div>
+
+                <div class="workflow-card">
+                    <div class="workflow-number">02</div>
+                    <h3>Modern Development</h3>
+                    <p>Writing clean, maintainable, object-oriented code following industry standards in Python, C#, Node.js, and modern frontends.</p>
+                </div>
+
+                <div class="workflow-card">
+                    <div class="workflow-number">03</div>
+                    <h3>Testing & AI Tuning</h3>
+                    <p>Rigorous testing across browsers and breakpoints, API endpoint validation, and AI automation model optimization.</p>
+                </div>
+
+                <div class="workflow-card">
+                    <div class="workflow-number">04</div>
+                    <h3>Deployment & Support</h3>
+                    <p>Launching onto production environments, setting up Git workflows, and providing long-term reliability and enhancements.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+        <section id="contact" class="contact-section reveal">
+            <div class="section-title">
+                <span class="sub-title"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+                <h2 class="main-title">Let's Build Something <span class="highlight">Extraordinary</span></h2>
+                <p class="section-desc">Have a software requirement, AI project, or web application idea? Let's connect and discuss your vision.</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info-card">
+                    <div>
+                        <h3>Direct <span class="highlight">Contact</span></h3>
+                        <p>Feel free to reach out via WhatsApp, email, or by filling out the form. I am currently accepting freelance contracts and engineering roles.</p>
+
+                        <div class="info-list">
+                            <a href="mailto:hassanwork.pk@gmail.com" class="info-item">
+                                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="info-details">
+                                    <span>Email Address</span>
+                                    <p>hassanwork.pk@gmail.com</p>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/923710391108" target="_blank" class="info-item">
+                                <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                                <div class="info-details">
+                                    <span>WhatsApp Direct</span>
+                                    <p>+92 371 0391108</p>
+                                </div>
+                            </a>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="info-details">
+                                    <span>Location</span>
+                                    <p>Karachi, Pakistan (Global Remote)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/923422004590?text=Hi%20Hassan,%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project!" target="_blank" class="whatsapp-direct-btn">
+                        <i class="fab fa-whatsapp"></i> Quick Chat on WhatsApp
+                    </a>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div class="contact-form-card">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label for="service">Service Needed</label>
+                                <select id="service">
+                                    <option value="AI Development">AI & Automation Development</option>
+                                    <option value="Software Development">Software Development (C# / MVC / SQL)</option>
+                                    <option value="Full Stack Web">Full Stack Web (Node.js / Laravel)</option>
+                                    <option value="Wix Studio">Wix Studio Design & Velo</option>
+                                    <option value="Other">Other Custom Inquiries</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label for="subject">Project Subject</label>
+                                <input type="text" id="subject" placeholder="New Project Inquiry">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" rows="4" placeholder="Briefly describe your project requirements, goals, or timeline..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="send-btn" id="sendBtn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <div class="form-feedback" id="formFeedback">
+                            <i class="fas fa-check-circle"></i> Thank you! Your message has been prepared. Opening WhatsApp to deliver it directly...
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+            <div class="footer-copy">
+                &copy; 2026 <strong>Hassan Qurban</strong> | Software Engineer & AI Developer. All Rights Reserved.
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scroll To Top Button -->
+    <button id="goHomeBtn" class="go-home-btn" title="Back to Top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        // -------------------------------------------------------------
+        // 1. Loader Dismissal
+        // -------------------------------------------------------------
+        document.body.style.overflow = 'hidden';
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const loader = document.getElementById('loader-wrapper');
+                if (loader) {
+                    loader.style.opacity = '0';
+                    loader.style.visibility = 'hidden';
+                    setTimeout(() => {
+                        loader.style.display = 'none';
+                        document.body.style.overflow = 'auto';
+                    }, 700);
+                }
+            }, 800);
+        });
+
+        // -------------------------------------------------------------
+        // 2. Dark & Light Theme Switcher with Persistence
+        // -------------------------------------------------------------
+        const themeToggleBtn = document.getElementById('themeToggleBtn');
+        const themeIcon = document.getElementById('themeIcon');
+        const currentTheme = localStorage.getItem('portfolio-theme') || 'dark';
+
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        updateThemeIcon(currentTheme);
+
+        themeToggleBtn.addEventListener('click', () => {
+            const activeTheme = document.documentElement.getAttribute('data-theme');
+            const newTheme = activeTheme === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('portfolio-theme', newTheme);
+            updateThemeIcon(newTheme);
+        });
+
+        function updateThemeIcon(theme) {
+            if (theme === 'dark') {
+                themeIcon.className = 'fas fa-sun';
+                themeToggleBtn.title = "Switch to Light Mode";
+            } else {
+                themeIcon.className = 'fas fa-moon';
+                themeToggleBtn.title = "Switch to Dark Mode";
+            }
+        }
+
+        // -------------------------------------------------------------
+        // 4. Navbar Sticky Glass & Scrollspy
+        // -------------------------------------------------------------
+        const navbar = document.getElementById('navbar');
+        const goHomeBtn = document.getElementById('goHomeBtn');
+        const navSections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links li a');
+
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY;
+
+            // Navbar shadow & padding toggle
+            if (scrollPos > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // Go to top button
+            if (scrollPos > 450) {
+                goHomeBtn.classList.add('show');
+            } else {
+                goHomeBtn.classList.remove('show');
+            }
+
+            // Scrollspy active link
+            navSections.forEach(section => {
+                const top = section.offsetTop - 120;
+                const height = section.offsetHeight;
+                const id = section.getAttribute('id');
+
+                if (scrollPos >= top && scrollPos < top + height) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        goHomeBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = hamburger.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                const icon = hamburger.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+
+        // -------------------------------------------------------------
+        // 5. Dynamic Typing Animation
+        // -------------------------------------------------------------
+        const typingElement = document.getElementById('typing');
+        const roleTexts = [
+            "AI Solutions Developer 🤖",
+            "Software Engineer (C# & MVC) ⚙️",
+            "Python & Node.js Specialist ⚡",
+            "Full Stack Web Developer 💻",
+            "Wix Studio & UI Designer 🎨",
+            "SQL Server & Data Architect 🗄️"
+        ];
+
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typingSpeed = 90;
+
+        function typeLoop() {
+            const currentRole = roleTexts[roleIndex];
+
+            if (isDeleting) {
+                typingElement.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+                typingSpeed = 45;
+            } else {
+                typingElement.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+                typingSpeed = 90;
+            }
+
+            if (!isDeleting && charIndex === currentRole.length) {
+                isDeleting = true;
+                typingSpeed = 1600; // Pause at end of word
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roleTexts.length;
+                typingSpeed = 400; // Small pause before new word
+            }
+
+            setTimeout(typeLoop, typingSpeed);
+        }
+        typeLoop();
+
+        // -------------------------------------------------------------
+        // 6. Interactive Code Snippet Tabs (Hero Section)
+        // -------------------------------------------------------------
+        const codeTabBtns = document.querySelectorAll('.code-tab-btn');
+        const codeSnippets = {
+            'ai': document.getElementById('snippet-ai'),
+            'csharp': document.getElementById('snippet-csharp'),
+            'node': document.getElementById('snippet-node')
+        };
+
+        codeTabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                codeTabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const selectedTab = btn.getAttribute('data-tab');
+                Object.keys(codeSnippets).forEach(key => {
+                    codeSnippets[key].classList.remove('active');
+                });
+                if (codeSnippets[selectedTab]) {
+                    codeSnippets[selectedTab].classList.add('active');
+                }
+            });
+        });
+
+        // -------------------------------------------------------------
+        // 7. Hero Visual 3D Mouse Parallax
+        // -------------------------------------------------------------
+        const heroVisual = document.getElementById('heroVisual');
+        if (heroVisual) {
+            heroVisual.addEventListener('mousemove', (e) => {
+                const rect = heroVisual.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+
+                const profileCard = heroVisual.querySelector('.profile-card');
+                if (profileCard) {
+                    profileCard.style.transform = `perspective(1000px) rotateY(${x * 0.04}deg) rotateX(${-y * 0.04}deg)`;
+                }
+            });
+
+            heroVisual.addEventListener('mouseleave', () => {
+                const profileCard = heroVisual.querySelector('.profile-card');
+                if (profileCard) {
+                    profileCard.style.transform = `perspective(1000px) rotateY(0deg) rotateX(0deg)`;
+                }
+            });
+        }
+
+        // -------------------------------------------------------------
+        // 8. Intersection Observer for Scroll Reveals & Counters
+        // -------------------------------------------------------------
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+
+                    // Trigger Counters if in this section
+                    if (entry.target.id === 'counters' || entry.target.querySelector('[data-target]')) {
+                        startCounters();
+                    }
+
+                    // Trigger Skill Progress Bars if in skills section
+                    if (entry.target.id === 'skills' || entry.target.querySelector('.skill-bar-fill')) {
+                        animateSkillBars();
+                    }
+
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Animated Number Counters
+        let countersStarted = false;
+        function startCounters() {
+            if (countersStarted) return;
+            countersStarted = true;
+
+            const counters = document.querySelectorAll('.counter-box h2');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                let count = 0;
+                const increment = Math.ceil(target / 45);
+
+                const updateCount = () => {
+                    count += increment;
+                    if (count >= target) {
+                        counter.textContent = target + "+";
+                        if (target === 100) counter.textContent = "100%";
+                    } else {
+                        counter.textContent = count + "+";
+                        requestAnimationFrame(updateCount);
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        // Animate Skill Progress Bars
+        let skillsAnimated = false;
+        function animateSkillBars() {
+            if (skillsAnimated) return;
+            skillsAnimated = true;
+
+            const bars = document.querySelectorAll('.skill-bar-fill');
+            bars.forEach(bar => {
+                const width = bar.getAttribute('data-width');
+                bar.style.width = width;
+            });
+        }
+
+        // -------------------------------------------------------------
+        // 9. Project Filtering System
+        // -------------------------------------------------------------
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filterValue === 'all' || category.includes(filterValue)) {
+                        card.style.display = 'flex';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0) scale(1)';
+                        }, 50);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(15px) scale(0.95)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // -------------------------------------------------------------
+        // 10. Contact Form Submission & Direct WhatsApp Redirection
+        // -------------------------------------------------------------
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const service = document.getElementById('service').value;
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const feedback = document.getElementById('formFeedback');
+            const sendBtn = document.getElementById('sendBtn');
+
+            sendBtn.innerHTML = `<span>Preparing...</span> <i class="fas fa-spinner fa-spin"></i>`;
+
+            setTimeout(() => {
+                feedback.classList.add('success');
+                sendBtn.innerHTML = `<span>Sent!</span> <i class="fas fa-check"></i>`;
+
+                // Formulate WhatsApp message and launch
+                const waMessage = `*New Portfolio Contact Submission*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Email:* ${encodeURIComponent(email)}%0A*Service:* ${encodeURIComponent(service)}%0A*Subject:* ${encodeURIComponent(subject)}%0A*Message:* ${encodeURIComponent(message)}`;
+                
+                setTimeout(() => {
+                    window.open(`https://wa.me/923422004590?text=${waMessage}`, '_blank');
+                }, 1000);
+            }, 800);
+        }
+    </script>
+</body>
+</html>
