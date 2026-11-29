@@ -4,107 +4,104 @@ import { ArrowRight, MessageSquare, Palette, Code2, Rocket } from 'lucide-react'
 export default function Process() {
   const steps = [
     {
-      step: '01. Discovery',
-      title: 'Understanding Your Needs',
-      description: 'Requirements gathering, market research, and strategic roadmap alignment.',
+      num: '01',
+      label: 'Discovery',
+      title: 'Understanding Your Goals',
+      description: 'Requirements gathering, audience research, and clear technical roadmap planning.',
       icon: MessageSquare,
-      highlight: false,
     },
     {
-      step: '02. Design',
-      title: 'Creating Modern Layouts',
-      description: 'Wireframing, UI/UX aesthetics, responsive prototypes, and brand integration.',
+      num: '02',
+      label: 'Design',
+      title: 'Crafting Modern UI/UX',
+      description: 'Wireframing, brand-aligned luxury visuals, responsive layouts, and interactive flows.',
       icon: Palette,
-      highlight: false,
     },
     {
-      step: '03. Development',
-      title: 'Building Your Website',
-      description: 'Clean coding, CMS integration, fast animations, and responsive optimization.',
+      num: '03',
+      label: 'Development',
+      title: 'Engineering & Integration',
+      description: 'Clean scalable code, database architecture, AI workflows, and speed optimization.',
       icon: Code2,
-      highlight: true, // highlighted active in the original screenshot
     },
     {
-      step: '04. Launch',
-      title: 'Going Live & Support',
-      description: 'Testing, domain setup, technical SEO checklist, and post-launch maintenance.',
+      num: '04',
+      label: 'Launch',
+      title: 'Deployment & Support',
+      description: 'Cross-device QA testing, technical SEO setup, live launch, and ongoing maintenance.',
       icon: Rocket,
-      highlight: false,
     },
   ];
 
   return (
-    <section id="process" className="py-14 sm:py-20 relative">
+    <section id="process" className="py-16 sm:py-20 relative border-t border-white/[0.05]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          
-          {/* Left Column: Heading & Button */}
-          <div className="lg:col-span-3 flex flex-col items-center lg:items-start text-center lg:text-left">
-            <h2 className="font-heading font-black text-3xl sm:text-4xl text-white mb-2 leading-tight">
+        {/* Section Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div className="inline-flex items-center gap-2 mb-3 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10">
+              <span className="w-2 h-2 rounded-full bg-[#f5a623] animate-pulse" />
+              <span className="text-[11px] font-semibold tracking-wider text-neutral-300 uppercase">
+                How We Work
+              </span>
+            </div>
+
+            <h2 className="font-heading font-black text-3xl sm:text-4xl text-white leading-tight">
               My <span className="text-[#f5a623]">Process</span>
             </h2>
+          </div>
 
-            <p className="text-xs sm:text-sm text-neutral-400 font-normal leading-relaxed mb-6">
-              A transparent, streamlined, and results-driven workflow.
+          <div className="flex flex-wrap items-center gap-4">
+            <p className="text-xs sm:text-sm text-neutral-400 max-w-sm leading-relaxed">
+              A transparent, milestone-driven workflow from first conversation to launch.
             </p>
-
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 border border-white/20 hover:border-[#f5a623] bg-white/5 hover:bg-[#f5a623]/10 text-neutral-200 hover:text-[#f5a623] font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full transition-all duration-300 group shadow-sm"
+              className="inline-flex items-center gap-2 border border-white/20 hover:border-[#f5a623] bg-white/5 hover:bg-[#f5a623]/10 text-neutral-200 hover:text-[#f5a623] font-semibold text-xs px-5 py-2.5 rounded-full transition-all duration-300 group shrink-0"
             >
-              <span>How It Works</span>
+              <span>Start a Project</span>
               <ArrowRight className="w-3.5 h-3.5 text-[#f5a623] group-hover:translate-x-1 transition-transform duration-200" />
             </a>
           </div>
+        </div>
 
-          {/* Right Column: Steps connected by line */}
-          <div className="lg:col-span-9 relative">
-            {/* Connecting golden line on desktop */}
-            <div className="hidden md:block absolute top-[28px] left-[5%] right-[5%] h-[2px] bg-gradient-to-r from-transparent via-[#f5a623]/60 to-transparent -z-0" />
+        {/* 4 Connected Step Cards */}
+        <div className="relative">
+          {/* Desktop Timeline Connector */}
+          <div className="hidden lg:block absolute top-11 left-[10%] right-[10%] h-[2px] bg-gradient-to-r from-[#f5a623]/10 via-[#f5a623]/50 to-[#f5a623]/10 pointer-events-none" />
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-4 relative z-10">
-              {steps.map((item, index) => {
-                const Icon = item.icon;
-                return (
-                  <div
-                    key={index}
-                    className="flex flex-col items-center text-center group cursor-default"
-                  >
-                    {/* Circle Icon with Pulse/Glow */}
-                    <div
-                      className={`w-14 h-14 rounded-full flex items-center justify-center mb-3.5 transition-all duration-300 ${
-                        item.highlight
-                          ? 'bg-[#181924] border-2 border-[#f5a623] shadow-[0_0_30px_rgba(245,166,35,0.5)] scale-110'
-                          : 'bg-[#101117] border border-white/15 group-hover:border-[#f5a623]/70 group-hover:bg-[#f5a623]/10'
-                      }`}
-                    >
-                      <Icon
-                        className={`w-6 h-6 transition-transform duration-300 group-hover:scale-110 ${
-                          item.highlight ? 'text-[#f5a623]' : 'text-neutral-300 group-hover:text-[#f5a623]'
-                        }`}
-                      />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 relative z-10">
+            {steps.map((item) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={item.num}
+                  className="group rounded-2xl bg-gradient-to-b from-[#13141c]/95 to-[#0b0c10]/95 border border-white/10 hover:border-[#f5a623]/55 p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(245,166,35,0.14)]"
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-5">
+                      <div className="w-12 h-12 rounded-2xl bg-[#161722] border border-white/15 group-hover:border-[#f5a623] group-hover:bg-[#f5a623]/15 flex items-center justify-center transition-all duration-300 shadow-md">
+                        <Icon className="w-5 h-5 text-[#f5a623] group-hover:scale-110 transition-transform" />
+                      </div>
+                      <span className="font-heading font-black text-2xl text-white/15 group-hover:text-[#f5a623]/60 transition-colors">
+                        {item.num}
+                      </span>
                     </div>
 
-                    {/* Step Title & Description */}
-                    <span
-                      className={`text-xs font-bold mb-1 tracking-wide ${
-                        item.highlight ? 'text-[#f5a623]' : 'text-white'
-                      }`}
-                    >
-                      {item.step}
-                    </span>
-                    <span className="text-xs text-neutral-300 font-medium mb-1">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#f5a623] mb-1">
+                      {item.label}
+                    </div>
+                    <h3 className="font-heading font-bold text-base text-white mb-2">
                       {item.title}
-                    </span>
-                    <span className="text-[11px] text-neutral-400 font-normal leading-relaxed max-w-[180px]">
+                    </h3>
+                    <p className="text-xs text-neutral-400 leading-relaxed">
                       {item.description}
-                    </span>
+                    </p>
                   </div>
-                );
-              })}
-            </div>
+                </div>
+              );
+            })}
           </div>
-
         </div>
       </div>
     </section>

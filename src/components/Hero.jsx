@@ -51,11 +51,11 @@ export default function Hero() {
           
           {/* Left Hero Content */}
           <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left z-10">
-            {/* Top Subtitle Badge */}
-            <div className="inline-flex items-center gap-2 mb-3 sm:mb-4 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10">
-              <span className="w-4 sm:w-5 h-[2px] bg-[#f5a623]" />
+            {/* Top Availability & Role Badge */}
+            <div className="inline-flex items-center gap-2.5 mb-3 sm:mb-4 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
               <span className="text-[11px] sm:text-xs font-semibold tracking-wider text-neutral-200 uppercase">
-                Wix Studio Web Designer
+                Available for Hire • Wix Studio &amp; Full Stack
               </span>
             </div>
 
@@ -82,22 +82,51 @@ export default function Hero() {
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-4 mb-6 sm:mb-8 w-full sm:w-auto">
+            <div className="flex flex-wrap justify-center lg:justify-start items-center gap-3 sm:gap-4 mb-6 sm:mb-7 w-full sm:w-auto">
               <a
-                href="#work"
-                className="group flex items-center justify-center gap-2 bg-[#f5a623] hover:bg-[#ffb830] active:scale-95 text-black font-semibold text-xs sm:text-sm px-6 sm:px-7 py-3 rounded-full shadow-[0_0_25px_rgba(245,166,35,0.35)] hover:shadow-[0_0_35px_rgba(245,166,35,0.55)] transition-all duration-300 hover:-translate-y-0.5"
+                href="#hire"
+                className="group flex items-center justify-center gap-2 bg-[#f5a623] hover:bg-[#ffb830] active:scale-95 text-black font-bold text-xs sm:text-sm px-6 sm:px-7 py-3 rounded-full shadow-[0_0_25px_rgba(245,166,35,0.4)] hover:shadow-[0_0_35px_rgba(245,166,35,0.6)] transition-all duration-300 hover:-translate-y-0.5"
               >
-                <span>View My Work</span>
+                <span>Hire Me</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
               </a>
 
               <a
-                href="#contact"
+                href="#work"
                 className="group flex items-center justify-center gap-2 border border-white/20 hover:border-[#f5a623]/80 bg-white/5 hover:bg-[#f5a623]/10 text-white hover:text-[#f5a623] font-medium text-xs sm:text-sm px-5 sm:px-6 py-3 rounded-full backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5"
               >
-                <span>Let's Connect</span>
-                <UserCheck className="w-4 h-4 text-[#f5a623]" />
+                <span>View My Work</span>
               </a>
+
+              <a
+                href="#contact"
+                className="group flex items-center justify-center gap-2 border border-[#f5a623]/30 hover:border-[#f5a623] bg-[#f5a623]/5 hover:bg-[#f5a623]/15 text-[#f5a623] font-medium text-xs sm:text-sm px-5 py-3 rounded-full backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5"
+              >
+                <span>Request Project</span>
+                <UserCheck className="w-4 h-4" />
+              </a>
+            </div>
+
+            {/* Authority Metrics Bar */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 w-full max-w-xl mb-6 sm:mb-7">
+              {[
+                { value: '4+ Yrs', label: 'Experience' },
+                { value: '45+', label: 'Projects Shipped' },
+                { value: '100%', label: 'Client Focus' },
+                { value: '< 24h', label: 'Response Time' },
+              ].map((m) => (
+                <div
+                  key={m.label}
+                  className="rounded-xl bg-white/[0.03] border border-white/10 px-3 py-2.5 text-center lg:text-left backdrop-blur-sm"
+                >
+                  <div className="font-heading font-black text-sm sm:text-base text-[#f5a623]">
+                    {m.value}
+                  </div>
+                  <div className="text-[10px] sm:text-[11px] text-neutral-400 font-medium">
+                    {m.label}
+                  </div>
+                </div>
+              ))}
             </div>
 
             {/* Social Media Links */}

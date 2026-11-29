@@ -1,7 +1,7 @@
 import React from 'react';
-import { ChevronUp } from 'lucide-react';
+import { ChevronUp, ShieldCheck } from 'lucide-react';
 
-export default function Footer() {
+export default function Footer({ onOpenAdmin }) {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -42,13 +42,22 @@ export default function Footer() {
         {/* Right Side: Links & Scroll to top */}
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-3 text-[11px] text-neutral-400">
-            <a href="#" className="hover:text-[#f5a623] transition-colors">
-              Privacy Policy
+            <a href="#work" className="hover:text-[#f5a623] transition-colors">
+              Projects
             </a>
             <span className="text-neutral-700">|</span>
-            <a href="#" className="hover:text-[#f5a623] transition-colors">
-              Terms of Service
+            <a href="#contact" className="hover:text-[#f5a623] transition-colors">
+              Request Work
             </a>
+            <span className="text-neutral-700">|</span>
+            <button
+              type="button"
+              onClick={onOpenAdmin}
+              className="inline-flex items-center gap-1 text-[#f5a623]/90 hover:text-[#f5a623] font-medium transition-colors cursor-pointer"
+            >
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>Admin Panel</span>
+            </button>
           </div>
 
           <button

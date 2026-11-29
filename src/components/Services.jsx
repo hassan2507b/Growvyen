@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, Monitor, TrendingUp, Bot, Layers, Sparkles, Cpu, CheckCircle2, Zap, ShieldCheck, MessageCircle } from 'lucide-react';
 
-export default function Services() {
+export default function Services({ onSelectService }) {
   const services = [
     {
       id: 'web-design',
@@ -102,7 +102,7 @@ export default function Services() {
   ];
 
   return (
-    <section id="services" className="py-14 sm:py-20 relative">
+    <section id="services" className="py-16 sm:py-20 relative border-t border-white/[0.05]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           
@@ -128,7 +128,7 @@ export default function Services() {
               href="#contact"
               className="inline-flex items-center gap-2 bg-[#f5a623] hover:bg-[#ffb830] active:scale-95 text-black font-semibold text-xs sm:text-sm px-6 py-2.5 rounded-full transition-all duration-300 group shadow-[0_0_20px_rgba(245,166,35,0.3)] mb-8"
             >
-              <span>Explore All Services</span>
+              <span>Request a Service</span>
               <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
             </a>
 
@@ -228,7 +228,7 @@ export default function Services() {
                 </p>
 
                 {/* Feature Tags */}
-                <div className="flex flex-wrap items-center justify-center gap-1.5 mt-auto">
+                <div className="flex flex-wrap items-center justify-center gap-1.5 mt-auto mb-4">
                   {service.features.map((feat, idx) => (
                     <span
                       key={idx}
@@ -238,6 +238,15 @@ export default function Services() {
                     </span>
                   ))}
                 </div>
+
+                <a
+                  href="#contact"
+                  onClick={() => onSelectService && onSelectService(service.title)}
+                  className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#f5a623] hover:text-[#ffb830] transition-colors pt-2 border-t border-white/10 w-full justify-center"
+                >
+                  <span>Request {service.title}</span>
+                  <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
+                </a>
               </div>
             ))}
           </div>

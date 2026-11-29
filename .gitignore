@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Backend SQLite DB & local auth secret
+server/data/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
