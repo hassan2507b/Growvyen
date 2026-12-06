@@ -62,9 +62,21 @@ const PROJECTS = [
     link: 'https://hassan2507b.github.io/Shreak-And-Juics/',
     status: 'Live Demo',
   },
+  {
+    id: 6,
+    title: 'School Management System',
+    category: 'PHP',
+    image: '/images/school-management.jpg',
+    fallbackImage: '/images/project-2.png',
+    description:
+      'A complete PHP-based school management system for Elite Scholars featuring a full Admin Dashboard, Student & Staff Portals, online admissions, campus directory, and academic tracking.',
+    tags: ['PHP', 'Admin Dashboard', 'Full Stack', 'Student Portal'],
+    link: 'https://school-managment-website.site.je/',
+    status: 'Live Site',
+  },
 ];
 
-const CATEGORIES = ['All', 'Full Stack', 'E-Commerce', 'Node.js'];
+const CATEGORIES = ['All', 'Full Stack', 'E-Commerce', 'Node.js', 'PHP'];
 
 export default function Projects({ onSelectProject }) {
   const [activeFilter, setActiveFilter] = useState('All');
