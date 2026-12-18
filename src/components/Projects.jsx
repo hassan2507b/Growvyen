@@ -47,7 +47,7 @@ const PROJECTS = [
     description:
       'A stylish e-commerce store for premium bags, featuring curated brands, elegant product showcases, and a seamless shopping experience.',
     tags: ['E-commerce', 'Bags', 'Fashion', 'UI/UX'],
-    link: 'https://hassan2507b.github.io/bags/',
+    link: 'https://hassan-bag.netlify.app/',
     status: 'Live Demo',
   },
   {
