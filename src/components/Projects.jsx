@@ -23,7 +23,7 @@ const PROJECTS = [
     description:
       'An elegant bridal mehndi website showcasing henna artistry, bespoke wedding designs, bridal services, and appointment booking.',
     tags: ['Full Stack', 'Mehndi Booking', 'Digital Menu', 'UI/UX'],
-    link: 'https://hassan2507b.github.io/Mehndi-website-/',
+    link: 'https://mehandii.netlify.app/',
     status: 'Live Demo',
   },
   {
