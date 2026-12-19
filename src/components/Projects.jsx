@@ -35,7 +35,7 @@ const PROJECTS = [
     description:
       'A luxury beauty e-commerce store showcasing premium skincare and makeup products with an elegant shopping experience.',
     tags: ['E-commerce', 'Skincare', 'Makeup', 'UI/UX'],
-    link: 'https://hassan2507b.github.io/Luxury-beauty-Website/',
+    link: 'https://glow-theoryy.netlify.app/',
     status: 'Live Demo',
   },
   {
