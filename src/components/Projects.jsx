@@ -59,7 +59,7 @@ const PROJECTS = [
     description:
       'A vibrant juice bar website featuring fresh fruit blends, an appetizing menu, and convenient online ordering.',
     tags: ['Juice Bar', 'Fresh Juices', 'Online Ordering', 'UI/UX'],
-    link: 'https://hassan2507b.github.io/Shreak-And-Juics/',
+    link: 'https://shreak-juices.netlify.app/',
     status: 'Live Demo',
   },
   {
